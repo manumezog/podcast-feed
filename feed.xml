@@ -22,6 +22,20 @@
       <link>https://manumezog.github.io/podcast-feed/feed.xml</link>
     </image>
     <item>
+      <title>The Robotics Brief — Drones Squeeze Through Tight Spaces</title>
+      <enclosure url="https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-12-02.mp3" length="7979565" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Witness the future of agile flight as engineers unveil a remarkable morphing drone capable of dynamically squeezing its frame to navigate impossibly tight spaces. This week, we explore the mechanics behind this shape-shifting aerial vehicle and discuss how bio-inspired design is revolutionizing search and rescue operations in cluttered environments. Discover how squeezing through the smallest gaps unlocks unprecedented access for autonomous systems in disaster zones. Tune in to see how the latest breakthrough in drone technology is reshaping the boundaries of robotics.</description>
+      <itunes:summary>Witness the future of agile flight as engineers unveil a remarkable morphing drone capable of dynamically squeezing its frame to navigate impossibly tight spaces. This week, we explore the mechanics behind this shape-shifting aerial vehicle and discuss how bio-inspired design is revolutionizing search and rescue operations in cluttered environments. Discover how squeezing through the smallest gaps unlocks unprecedented access for autonomous systems in disaster zones. Tune in to see how the latest breakthrough in drone technology is reshaping the boundaries of robotics.</itunes:summary>
+      <itunes:subtitle>Witness the future of agile flight as engineers unveil a remarkable morphing drone capable of dynamically squeezing its frame to navigate impossibly tight spaces. This week, we explore the mechanics behind this shape-shifting aerial vehicle and discuss ho</itunes:subtitle>
+      <itunes:duration>08:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/artwork.jpg"/>
+    </item>
+
+    <item>
       <title>The Robotics Brief — AI Models Learn and Translate Visually</title>
       <enclosure url="https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-11-14.mp3" length="13534893" type="audio/mpeg"/>
       <guid isPermaLink="false">https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-11-14.mp3</guid>
