@@ -22,6 +22,20 @@
       <link>https://manumezog.github.io/podcast-feed/feed.xml</link>
     </image>
     <item>
+      <title>The Robotics Brief — Advancements in Robotics and AI Policies</title>
+      <enclosure url="https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-12-23.mp3" length="10057773" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Discover how millimeter-wave radar apertures are unlocking panoramic three-dimensional geometry and novel views, while new research explores how generated human videos help humanoid robots maintain task-critical contact during complex loco-manipulation. Listeners will also learn about the latest breakthroughs in closed-loop autonomous driving powered by frontier foundation models, alongside advanced techniques for generative robot policies and decentralized multi-agent learning for contact-rich embodied interactions. Tune in to stay ahead of the curve in cutting-edge robotics.</description>
+      <itunes:summary>Discover how millimeter-wave radar apertures are unlocking panoramic three-dimensional geometry and novel views, while new research explores how generated human videos help humanoid robots maintain task-critical contact during complex loco-manipulation. Listeners will also learn about the latest breakthroughs in closed-loop autonomous driving powered by frontier foundation models, alongside advanced techniques for generative robot policies and decentralized multi-agent learning for contact-rich embodied interactions. Tune in to stay ahead of the curve in cutting-edge robotics.</itunes:summary>
+      <itunes:subtitle>Discover how millimeter-wave radar apertures are unlocking panoramic three-dimensional geometry and novel views, while new research explores how generated human videos help humanoid robots maintain task-critical contact during complex loco-manipulation. L</itunes:subtitle>
+      <itunes:duration>10:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/artwork.jpg"/>
+    </item>
+
+    <item>
       <title>The Robotics Brief — Drones Squeeze Through Tight Spaces</title>
       <enclosure url="https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-12-02.mp3" length="7979565" type="audio/mpeg"/>
       <guid isPermaLink="false">https://pub-4462e924d1fb405a91da5291a177d44b.r2.dev/2026-12-02.mp3</guid>
